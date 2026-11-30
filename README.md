@@ -2,7 +2,7 @@
 
 > An independently maintained continuation of the Python `iqoptionapi` project, updated to work with newer IQ Option web and WebSocket behaviour and expanded to support additional instrument categories.
 
-[![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.9.9-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Status](https://img.shields.io/badge/status-community--maintained-blue)](#project-status)
 [![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)](#contributing)
 
@@ -98,8 +98,8 @@ A typical connection depends on both transports:
 Clone this maintained fork and install it locally:
 
 ```bash
-git clone https://github.com/<your-github-username>/<your-repository-name>.git
-cd <your-repository-name>
+git clone https://github.com/sonyx-py/iqoptionapi-latest-version.git
+cd iqoptionapi-latest-version
 python -m pip install -e .
 ```
 
